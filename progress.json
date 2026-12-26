@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T19:41:12.134Z",
+  "generated_at": "2026-12-26T19:59:34.930Z",
   "items": {
     "problem:22": {
       "kind": "problem",
@@ -438,6 +438,17 @@
       "path": "math/0007-vector-operations",
       "first_solved_at": "2026-12-26T19:41:12.156Z",
       "last_pushed_at": "2026-12-26T19:41:12.156Z"
+    },
+    "math:9": {
+      "kind": "math",
+      "id": "9",
+      "title": "Matrix Basics",
+      "difficulty": "easy",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/math-problems/9",
+      "path": "math/0009-matrix-basics",
+      "first_solved_at": "2026-12-26T19:59:32.848Z",
+      "last_pushed_at": "2026-12-26T19:59:32.848Z"
     }
   }
 }
