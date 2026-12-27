@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**43** solved · 34 problems · 0 labs · 7 math · 2 intuition
+**44** solved · 34 problems · 0 labs · 8 math · 2 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -58,6 +58,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Bayes' Theorem](https://www.deep-ml.com/math-problems/20) | medium | 2026-12-26 | [solution](math/0020-bayes-theorem) |
 | [Inverse and Rank](https://www.deep-ml.com/math-problems/12) | medium | 2026-12-26 | [solution](math/0012-inverse-and-rank) |
 | [Matrix Multiplication](https://www.deep-ml.com/math-problems/10) | medium | 2026-12-26 | [solution](math/0010-matrix-multiplication) |
+| [Multivariate Calculus](https://www.deep-ml.com/math-problems/2) | medium | 2026-12-27 | [solution](math/0002-multivariate-calculus) |
 
 ## Intuition
 
