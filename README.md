@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**41** solved · 32 problems · 0 labs · 7 math · 2 intuition
+**42** solved · 33 problems · 0 labs · 7 math · 2 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -20,6 +20,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Count rows per group](https://www.deep-ml.com/problems/1107) | easy | 2026-11-01 | [solution](problems/1107-count-rows-per-group) |
 | [Customers Who Never Placed an Order](https://www.deep-ml.com/problems/1460) | easy | 2026-11-01 | [solution](problems/1460-customers-who-never-placed-an-order) |
 | [Delete Duplicate Emails Keeping One](https://www.deep-ml.com/problems/1112) | easy | 2026-11-01 | [solution](problems/1112-delete-duplicate-emails-keeping-one) |
+| [Derivative of a Polynomial](https://www.deep-ml.com/problems/116) | easy | 2026-12-27 | [solution](problems/0116-derivative-of-a-polynomial) |
 | [Detect Overfitting or Underfitting](https://www.deep-ml.com/problems/86) | easy | 2026-09-17 | [solution](problems/0086-detect-overfitting-or-underfitting) |
 | [Filter rows with WHERE](https://www.deep-ml.com/problems/1103) | easy | 2026-09-18 | [solution](problems/1103-filter-rows-with-where) |
 | [Grayscale Image Contrast Calculator](https://www.deep-ml.com/problems/82) | easy | 2026-09-18 | [solution](problems/0082-grayscale-image-contrast-calculator) |
