@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T19:27:28.828Z",
+  "generated_at": "2026-12-29T22:36:59.561Z",
   "items": {
     "problem:22": {
       "kind": "problem",
@@ -663,6 +663,19 @@
       "path": "math/0127-precision-and-recall-at-a-threshold",
       "first_solved_at": "2026-12-28T19:27:28.129Z",
       "last_pushed_at": "2026-12-28T19:27:28.129Z"
+    },
+    "intuition:line-of-best-fit": {
+      "kind": "intuition",
+      "id": "line-of-best-fit",
+      "title": "Through the cloud",
+      "difficulty": "easy",
+      "category": "Learning from mistakes",
+      "url": "https://www.deep-ml.com/intuition/line-of-best-fit",
+      "path": "intuition/line-of-best-fit-through-the-cloud",
+      "first_solved_at": "2026-12-29T22:36:57.323Z",
+      "last_pushed_at": "2026-12-29T22:36:57.323Z",
+      "language": "python",
+      "lines": 8
     }
   }
 }
